@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+envelopes*.jsonl
+refunds.jsonl
+*.log
+old_dryrun0/
+.env

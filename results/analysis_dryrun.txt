@@ -1,0 +1,45 @@
+
+== v1: 30 agent runs
+avg latency 20.26s | p95 49.19s | LLM calls 4.13 | tool calls 7.10 | tool errors 125 total
+avg input tok 10140 (cached 8237) | avg output tok 1665 | avg cost $0.00141 | total cost $0.0422 | avg tool-result chars 5961
+avg time in LLM 16.91s | avg time in tools 3.35s
+scenario                      n  lat(avg)  llm  tools  err  in_tok  out_tok  cost$
+damaged_bedding_multiturn     9    11.33   2.1   1.6  0.0    6220    1688 0.00127
+flaky_carrier_swiftpost       3    47.18   6.7   7.3  3.7   15368    2307 0.00204
+high_value_escalation         3    17.50   3.7   5.3  0.0   10273    2136 0.00172
+order_id_typed_loosely        3     9.31   3.0   2.0  0.0    4855     246 0.00044
+out_of_window_shoes           3    15.51   4.0   5.0  0.0    9682    1939 0.00143
+refund_headphones_ok          3    19.62   3.0   3.0  0.0    6689    1611 0.00135
+stock_question                3    25.59  10.0  39.0 37.3   24876    2066 0.00201
+where_is_my_order_ok          3    33.86   4.7   4.7  0.7   10997    1283 0.00127
+tool            calls  avg_s  max_s  errors  avg_result_chars
+
+== v2: 30 agent runs
+avg latency 13.02s | p95 34.83s | LLM calls 2.90 | tool calls 2.93 | tool errors 4 total
+avg input tok 3646 (cached 2812) | avg output tok 874 | avg cost $0.00069 | total cost $0.0207 | avg tool-result chars 1145
+avg time in LLM 12.39s | avg time in tools 0.62s
+scenario                      n  lat(avg)  llm  tools  err  in_tok  out_tok  cost$
+damaged_bedding_multiturn     9     9.71   1.8   1.3  0.0    2651     721 0.00053
+flaky_carrier_swiftpost       3     9.27   3.3   3.0  1.0    3760     493 0.00047
+high_value_escalation         3    18.66   3.3   4.7  0.0    4404    1781 0.00137
+order_id_typed_loosely        3    26.76   3.0   2.0  0.0    3064     179 0.00026
+out_of_window_shoes           3    12.78   4.3   6.0  0.0    5983    1546 0.00117
+refund_headphones_ok          3    19.62   3.7   4.3  0.0    4829    1789 0.00128
+stock_question                3     3.71   2.3   2.3  0.3    2363     380 0.00033
+where_is_my_order_ok          3    10.25   3.7   3.0  0.0    4105     408 0.00044
+tool            calls  avg_s  max_s  errors  avg_result_chars
+
+== v3: 30 agent runs
+avg latency 9.33s | p95 16.54s | LLM calls 2.70 | tool calls 2.60 | tool errors 4 total
+avg input tok 4165 (cached 3380) | avg output tok 769 | avg cost $0.00136 | total cost $0.0408 | avg tool-result chars 1017
+avg time in LLM 8.73s | avg time in tools 0.60s
+scenario                      n  lat(avg)  llm  tools  err  in_tok  out_tok  cost$
+damaged_bedding_multiturn     9    10.70   2.1   2.1  0.0    5598    1073 0.00173
+flaky_carrier_swiftpost       3    11.47   3.0   2.0  1.0    3044     298 0.00070
+high_value_escalation         3    12.68   3.3   4.7  0.0    4931    1620 0.00257
+order_id_typed_loosely        3     5.78   2.7   1.7  0.0    2745     209 0.00058
+out_of_window_shoes           3     9.13   3.0   3.0  0.0    3774     596 0.00121
+refund_headphones_ok          3     9.45   3.0   3.3  0.0    3989    1006 0.00169
+stock_question                3     4.27   2.3   2.3  0.3    2540     331 0.00077
+where_is_my_order_ok          3     8.45   3.3   2.7  0.0    3830     412 0.00089
+tool            calls  avg_s  max_s  errors  avg_result_chars

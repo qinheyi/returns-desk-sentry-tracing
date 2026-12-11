@@ -1,0 +1,251 @@
+{
+ "v1": {
+  "runs": 30,
+  "avg_latency": 20.256928181648256,
+  "p95_latency": 49.19046998023987,
+  "avg_llm_calls": 4.133333333333334,
+  "avg_tool_calls": 7.1,
+  "tool_errors": 125,
+  "avg_input": 10139.766666666666,
+  "avg_output": 1665.0666666666666,
+  "avg_cost": 0.0014080100000000001,
+  "total_cost": 0.0422403,
+  "reasoning_share": 0.7424727738629084,
+  "avg_tool_result_chars": 5960.633333333333,
+  "length_truncated": 5,
+  "max_chat_s": 62.70349311828613,
+  "median_chat_s": 2.7500250339508057,
+  "scen": {
+   "where_is_my_order_ok": {
+    "n": 3,
+    "latency": 33.85642306009928,
+    "tools": 4.666666666666667,
+    "errors": 0.6666666666666666,
+    "cost": 0.0012673,
+    "steps": 4.666666666666667
+   },
+   "refund_headphones_ok": {
+    "n": 3,
+    "latency": 19.620008786519367,
+    "tools": 3.0,
+    "errors": 0.0,
+    "cost": 0.00134762,
+    "steps": 3.0
+   },
+   "order_id_typed_loosely": {
+    "n": 3,
+    "latency": 9.306105057398478,
+    "tools": 2.0,
+    "errors": 0.0,
+    "cost": 0.0004436,
+    "steps": 3.0
+   },
+   "flaky_carrier_swiftpost": {
+    "n": 3,
+    "latency": 47.18189334869385,
+    "tools": 7.333333333333333,
+    "errors": 3.6666666666666665,
+    "cost": 0.00203936,
+    "steps": 6.666666666666667
+   },
+   "out_of_window_shoes": {
+    "n": 3,
+    "latency": 15.508228381474813,
+    "tools": 5.0,
+    "errors": 0.0,
+    "cost": 0.00142794,
+    "steps": 4.0
+   },
+   "high_value_escalation": {
+    "n": 3,
+    "latency": 17.503252426783245,
+    "tools": 5.333333333333333,
+    "errors": 0.0,
+    "cost": 0.00171971,
+    "steps": 3.6666666666666665
+   },
+   "damaged_bedding_multiturn": {
+    "n": 9,
+    "latency": 11.33367551697625,
+    "tools": 1.5555555555555556,
+    "errors": 0.0,
+    "cost": 0.0012734666666666665,
+    "steps": 2.111111111111111
+   },
+   "stock_question": {
+    "n": 3,
+    "latency": 25.59234420458476,
+    "tools": 39.0,
+    "errors": 37.333333333333336,
+    "cost": 0.00201417,
+    "steps": 10.0
+   }
+  }
+ },
+ "v2": {
+  "runs": 30,
+  "avg_latency": 13.015930922826131,
+  "p95_latency": 34.82800006866455,
+  "avg_llm_calls": 2.9,
+  "avg_tool_calls": 2.933333333333333,
+  "tool_errors": 4,
+  "avg_input": 3646.1666666666665,
+  "avg_output": 873.9666666666667,
+  "avg_cost": 0.0006916265,
+  "total_cost": 0.020748795,
+  "reasoning_share": 0.6784392997444602,
+  "avg_tool_result_chars": 1145.0333333333333,
+  "length_truncated": 0,
+  "max_chat_s": 62.57997393608093,
+  "median_chat_s": 2.5763940811157227,
+  "scen": {
+   "where_is_my_order_ok": {
+    "n": 3,
+    "latency": 10.25202226638794,
+    "tools": 3.0,
+    "errors": 0.0,
+    "cost": 0.0004387,
+    "steps": 3.6666666666666665
+   },
+   "refund_headphones_ok": {
+    "n": 3,
+    "latency": 19.615124384562176,
+    "tools": 4.333333333333333,
+    "errors": 0.0,
+    "cost": 0.0012848599999999999,
+    "steps": 3.6666666666666665
+   },
+   "order_id_typed_loosely": {
+    "n": 3,
+    "latency": 26.756133317947388,
+    "tools": 2.0,
+    "errors": 0.0,
+    "cost": 0.00026147,
+    "steps": 3.0
+   },
+   "flaky_carrier_swiftpost": {
+    "n": 3,
+    "latency": 9.265385389328003,
+    "tools": 3.0,
+    "errors": 1.0,
+    "cost": 0.0004744,
+    "steps": 3.3333333333333335
+   },
+   "out_of_window_shoes": {
+    "n": 3,
+    "latency": 12.777787605921427,
+    "tools": 6.0,
+    "errors": 0.0,
+    "cost": 0.00116578,
+    "steps": 4.333333333333333
+   },
+   "high_value_escalation": {
+    "n": 3,
+    "latency": 18.663137594858807,
+    "tools": 4.666666666666667,
+    "errors": 0.0,
+    "cost": 0.00137228,
+    "steps": 3.3333333333333335
+   },
+   "damaged_bedding_multiturn": {
+    "n": 9,
+    "latency": 9.70584601826138,
+    "tools": 1.3333333333333333,
+    "errors": 0.0,
+    "cost": 0.0005309133333333333,
+    "steps": 1.7777777777777777
+   },
+   "stock_question": {
+    "n": 3,
+    "latency": 3.7121806144714355,
+    "tools": 2.3333333333333335,
+    "errors": 0.3333333333333333,
+    "cost": 0.00032603499999999996,
+    "steps": 2.3333333333333335
+   }
+  }
+ },
+ "v3": {
+  "runs": 30,
+  "avg_latency": 9.333982396125794,
+  "p95_latency": 16.538154125213623,
+  "avg_llm_calls": 2.7,
+  "avg_tool_calls": 2.6,
+  "tool_errors": 4,
+  "avg_input": 4164.833333333333,
+  "avg_output": 769.1,
+  "avg_cost": 0.0013610739999999999,
+  "total_cost": 0.040832219999999995,
+  "reasoning_share": 0.6467732847917479,
+  "avg_tool_result_chars": 1016.7666666666667,
+  "length_truncated": 0,
+  "max_chat_s": 10.622222900390625,
+  "median_chat_s": 2.851767063140869,
+  "scen": {
+   "where_is_my_order_ok": {
+    "n": 3,
+    "latency": 8.452819585800171,
+    "tools": 2.6666666666666665,
+    "errors": 0.0,
+    "cost": 0.0008852399999999999,
+    "steps": 3.3333333333333335
+   },
+   "refund_headphones_ok": {
+    "n": 3,
+    "latency": 9.451910972595215,
+    "tools": 3.3333333333333335,
+    "errors": 0.0,
+    "cost": 0.0016900399999999996,
+    "steps": 3.0
+   },
+   "order_id_typed_loosely": {
+    "n": 3,
+    "latency": 5.783868948618571,
+    "tools": 1.6666666666666667,
+    "errors": 0.0,
+    "cost": 0.0005830799999999999,
+    "steps": 2.6666666666666665
+   },
+   "flaky_carrier_swiftpost": {
+    "n": 3,
+    "latency": 11.473876317342123,
+    "tools": 2.0,
+    "errors": 1.0,
+    "cost": 0.00069746,
+    "steps": 3.0
+   },
+   "out_of_window_shoes": {
+    "n": 3,
+    "latency": 9.12933842341105,
+    "tools": 3.0,
+    "errors": 0.0,
+    "cost": 0.00121302,
+    "steps": 3.0
+   },
+   "high_value_escalation": {
+    "n": 3,
+    "latency": 12.683510700861612,
+    "tools": 4.666666666666667,
+    "errors": 0.0,
+    "cost": 0.0025682599999999997,
+    "steps": 3.3333333333333335
+   },
+   "damaged_bedding_multiturn": {
+    "n": 9,
+    "latency": 10.69735958841112,
+    "tools": 2.111111111111111,
+    "errors": 0.0,
+    "cost": 0.00173452,
+    "steps": 2.111111111111111
+   },
+   "stock_question": {
+    "n": 3,
+    "latency": 4.272420247395833,
+    "tools": 2.3333333333333335,
+    "errors": 0.3333333333333333,
+    "cost": 0.0007700799999999999,
+    "steps": 2.3333333333333335
+   }
+  }
+ }
+}
