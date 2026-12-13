@@ -29,5 +29,5 @@ if __name__ == "__main__":
             r = json.loads(l); runs[r["trace_id"]] = r
     for scen, ver, out in [("flaky_carrier_swiftpost", "v1", "flaky_v1"), ("flaky_carrier_swiftpost", "v2", "flaky_v2"), ("stock_question", "v1", "stock_v1"), ("stock_question", "v2", "stock_v2")]:
         t = [r for r in runs.values() if r["scenario"] == scen and r["version"] == ver and r["rep"] == 0 and r["turn"] == 0][0]["trace_id"]
-        render(t, rows, f"{scen} ({ver}) - {rows[t]['latency']:.1f}s, ${rows[t]['cost']:.5f}", f"../local_figures/{out}.png")
+        render(t, rows, f"{scen} ({ver}) - {rows[t]['latency']:.1f}s, ${rows[t]['cost']:.5f}", f"results/figures/{out}.png")
         print(out, t)
