@@ -24,10 +24,10 @@ def init(release):
     dsn = os.environ.get("SENTRY_DSN") or "https://public@localhost/1"
     sentry_sdk.init(
         dsn=dsn,
-        traces_sample_rate=1.0,
+        traces_sample_rate=1.0, trace_propagation_targets=[],  # do not leak trace headers to the model provider
         release=release,
         environment=os.environ.get("SENTRY_ENV", "demo"),
-        transport=TeeTransport,
+        transport=TeeTransport, debug=bool(os.environ.get("SENTRY_DEBUG")),
         disabled_integrations=[OpenAIIntegration()],  # we create gen_ai.chat spans ourselves (custom MiniMax cost + message parts)
         data_collection={"gen_ai": {"inputs": True, "outputs": True}},
     )

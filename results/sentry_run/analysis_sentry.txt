@@ -1,0 +1,63 @@
+
+== v1: 29 agent runs
+avg latency 20.36s | p95 48.02s | LLM calls 4.41 | tool calls 7.90 | tool errors 136 total
+avg input tok 11420 (cached 8949) | avg output tok 1843 | avg cost $0.00161 | total cost $0.0467 | avg tool-result chars 7031
+avg time in LLM 16.18s | avg time in tools 4.18s
+scenario                      n  lat(avg)  llm  tools  err  in_tok  out_tok  cost$
+damaged_bedding_multiturn     9    13.78   2.3   2.0  0.0    7422    1899 0.00144
+flaky_carrier_swiftpost       3    57.86   8.0   8.3  4.7   20663    2620 0.00233
+high_value_escalation         3    19.18   3.7   6.0  0.0   10555    2139 0.00197
+order_id_typed_loosely        3    10.64   3.0   2.0  0.0    4862     293 0.00046
+out_of_window_shoes           3    15.77   4.3   5.0  0.0   11118    2203 0.00184
+refund_headphones_ok          2    28.01   3.0   3.0  0.0    6680    2188 0.00158
+stock_question                3    19.75  10.0  42.3 40.3   25527    2127 0.00218
+where_is_my_order_ok          3    13.58   4.7   4.7  0.3   10952    1275 0.00143
+tool            calls  avg_s  max_s  errors  avg_result_chars
+check_inventory    95   0.00   0.00     81         62
+get_return_policy    38   0.00   0.00      0       3755
+get_tracking       29   4.18   6.00     14         64
+issue_refund        6   0.00   0.00      0        108
+lookup_order       61   0.00   0.00     41        866
+
+== v2: 30 agent runs
+avg latency 10.19s | p95 18.17s | LLM calls 3.00 | tool calls 3.20 | tool errors 6 total
+avg input tok 3877 (cached 3201) | avg output tok 830 | avg cost $0.00065 | total cost $0.0194 | avg tool-result chars 1271
+avg time in LLM 9.37s | avg time in tools 0.81s
+scenario                      n  lat(avg)  llm  tools  err  in_tok  out_tok  cost$
+damaged_bedding_multiturn     9    10.09   1.8   1.3  0.0    2561     695 0.00053
+flaky_carrier_swiftpost       3    10.85   3.7   2.7  1.0    4248     426 0.00035
+high_value_escalation         3    12.95   3.7   5.3  0.0    5104    1841 0.00136
+order_id_typed_loosely        3     6.69   3.0   2.0  0.0    3062     177 0.00020
+out_of_window_shoes           3    11.82   4.0   5.3  0.0    5379    1362 0.00103
+refund_headphones_ok          3    10.31   2.7   3.3  0.0    3138    1111 0.00082
+stock_question                3     4.09   2.3   2.7  0.7    2465     347 0.00032
+where_is_my_order_ok          3    14.94   5.3   6.7  0.3    7693     948 0.00081
+tool            calls  avg_s  max_s  errors  avg_result_chars
+check_inventory    19   0.00   0.00      3        146
+get_return_policy    37   0.00   0.00      0        706
+get_tracking       13   1.88   2.50      3        102
+issue_refund        6   0.00   0.00      0        108
+lookup_order       21   0.00   0.00      0        346
+
+== v3: 30 agent runs
+avg latency 9.97s | p95 19.98s | LLM calls 2.67 | tool calls 2.60 | tool errors 3 total
+avg input tok 3873 (cached 3275) | avg output tok 624 | avg cost $0.00112 | total cost $0.0337 | avg tool-result chars 1012
+avg time in LLM 9.34s | avg time in tools 0.62s
+scenario                      n  lat(avg)  llm  tools  err  in_tok  out_tok  cost$
+damaged_bedding_multiturn     9    10.63   2.0   1.8  0.0    4538     746 0.00125
+flaky_carrier_swiftpost       3    11.80   3.0   2.0  1.0    3081     316 0.00065
+high_value_escalation         3    12.16   3.3   4.3  0.0    4853    1196 0.00207
+order_id_typed_loosely        3     6.86   3.0   2.0  0.0    3076     180 0.00050
+out_of_window_shoes           3    15.39   3.3   4.0  0.0    4795     816 0.00148
+refund_headphones_ok          3     8.08   2.3   3.3  0.0    2841     907 0.00148
+stock_question                3     3.25   2.0   2.0  0.0    1909     167 0.00043
+where_is_my_order_ok          3    10.21   3.7   3.0  0.0    4563     418 0.00092
+tool            calls  avg_s  max_s  errors  avg_result_chars
+check_inventory    13   0.00   0.00      0         96
+get_return_policy    28   0.00   0.00      0        716
+get_tracking       10   1.87   2.50      3        115
+issue_refund        6   0.00   0.00      0        108
+lookup_order       21   0.00   0.00      0        346
+v1: empty replies 9/30, step-limit 3, replies quoting street address 5
+v2: empty replies 0/30, step-limit 1, replies quoting street address 0
+v3: empty replies 0/30, step-limit 0, replies quoting street address 0

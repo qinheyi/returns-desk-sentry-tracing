@@ -24,6 +24,8 @@ python analyze.py runs_v1.jsonl runs_v2.jsonl  # tables from the span envelopes
 * `store.py` - deterministic mock back office; the carrier API is simulated (injected latency, a flaky carrier). Refunds go to a local sandbox ledger only.
 * `telemetry.py` - Sentry init; tees every envelope to a local JSONL file for offline analysis.
 * `agent.py` - tools, agent loop and the span instrumentation.
-* `results/` - the outputs of the runs the article quotes.
+* `run_with_sentry.sh` + `analyze_sentry.py` - the run the article quotes: v1, v2, v3 sent to Sentry one after another (8 scenarios x 3), then analysed from the teed envelopes (envelopes rejected at ingest are dropped so numbers match Sentry).
+* `results/sentry_run/` - outputs of that Sentry run (2026-12-11, releases `returns-desk@v1/v2/v3`, environment `hackathon`): per-ticket stats, analysis tables, `summary.json`.
+* `results/` (top level) - an earlier local dry run without Sentry, kept for reference.
 
 License: MIT.

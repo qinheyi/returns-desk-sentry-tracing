@@ -1,0 +1,52 @@
+v1 {'runs': 29, 'avg_latency': 20.35803, 'p95_latency': 48.02444, 'avg_llm_calls': 4.41379, 'avg_tool_calls': 7.89655, 'tool_errors': 136, 'avg_input': 11420.31034, 'avg_output': 1842.65517, 'avg_cost': 0.00161, 'total_cost': 0.04671, 'reasoning_share': 0.78238, 'avg_tool_result_chars': 7030.55172, 'length_truncated': 10, 'max_chat_s': 19.42515, 'median_chat_s': 2.50194}
+v2 {'runs': 30, 'avg_latency': 10.19044, 'p95_latency': 18.17108, 'avg_llm_calls': 3.0, 'avg_tool_calls': 3.2, 'tool_errors': 6, 'avg_input': 3877.3, 'avg_output': 829.6, 'avg_cost': 0.00065, 'total_cost': 0.01942, 'reasoning_share': 0.65413, 'avg_tool_result_chars': 1271.23333, 'length_truncated': 2, 'max_chat_s': 17.4264, 'median_chat_s': 2.08979}
+v3 {'runs': 30, 'avg_latency': 9.96633, 'p95_latency': 19.97676, 'avg_llm_calls': 2.66667, 'avg_tool_calls': 2.6, 'tool_errors': 3, 'avg_input': 3873.13333, 'avg_output': 623.7, 'avg_cost': 0.00112, 'total_cost': 0.03373, 'reasoning_share': 0.57977, 'avg_tool_result_chars': 1011.93333, 'length_truncated': 0, 'max_chat_s': 11.88208, 'median_chat_s': 3.03081}
+
+v1: runs=30 empty_replies=9 [('refund_headphones_ok', 0, 0), ('damaged_bedding_multiturn', 0, 0), ('damaged_bedding_multiturn', 0, 1), ('refund_headphones_ok', 1, 0), ('damaged_bedding_multiturn', 1, 0), ('damaged_bedding_multiturn', 1, 1), ('flaky_carrier_swiftpost', 2, 0), ('damaged_bedding_multiturn', 2, 0), ('damaged_bedding_multiturn', 2, 1)] step_limit=3 [('stock_question', 0), ('stock_question', 1), ('stock_question', 2)] replies_with_street=5 ['where_is_my_order_ok', 'order_id_typed_loosely', 'where_is_my_order_ok', 'order_id_typed_loosely', 'flaky_carrier_swiftpost']
+ reasoning 41808 of 53437 models Counter({'MiniMax-M3.1-Flash': 128})
+ slowest chat 19.4 s out_tok 1500 refund_headphones_ok 54dae2f591504db090927c9734c1c73a 2026-12-11 08:42:10
+ slowest chat 16.8 s out_tok 1500 refund_headphones_ok e275739e78d34bfca746367cdd3c44ef 2026-12-11 08:38:45
+ length e275739e78d34bfca746367cdd3c44ef refund_headphones_ok 0 0 1500 None 2026-12-11 08:38:45 span a6c4b44b71deac25
+ length 4831f903121c4d3abef0b1dac2a700f6 damaged_bedding_multiturn 0 0 1500 None 2026-12-11 08:41:12 span a4c119f65cb2a850
+ length 2552c11402cd40c69d8053466d3ab57f damaged_bedding_multiturn 0 1 1500 None 2026-12-11 08:41:21 span 8ee7f4b12d417f01
+ length 54dae2f591504db090927c9734c1c73a refund_headphones_ok 1 0 1500 None 2026-12-11 08:42:10 span b213744ab2192c6c
+ length d08ee98a4c6b4cdbb588b4e7a4ca55e6 high_value_escalation 1 0 1500 None 2026-12-11 08:43:51 span 9f5d0342705b442f
+ length c0b4e6e7dfa3435ea0d462f9ff7d98ac damaged_bedding_multiturn 1 0 1500 None 2026-12-11 08:44:14 span 9671c219e9bc02bd
+ length c694b6b55624495ebe05f440e167da89 damaged_bedding_multiturn 1 1 1500 None 2026-12-11 08:44:22 span 86642e016756e993
+ length ec3576ddf66c449b9e355ed5491b9941 flaky_carrier_swiftpost 2 0 1500 None 2026-12-11 08:46:37 span 8d804f2790974754
+ length ded02f4d0bd04802923ee9be0541dd84 damaged_bedding_multiturn 2 0 1500 None 2026-12-11 08:47:47 span b23313f679ee6f40
+ length 9d68ba155aca440193a41130c9e0183d damaged_bedding_multiturn 2 1 1500 None 2026-12-11 08:47:56 span addb09ecb46fac4d
+  flaky_carrier_swiftpost rep0 d540e604b6d04b44813e742268f016b7 2026-12-11 08:39:13 lat=69.9s chats=9 tools=9 err=6 get_tracking=6 errs=[6.0, 6.0, 6.0, 6.0, 6.0, 6.0] reply="Hi — small correction: the order is under **Liam Walker**, so I'll add"
+  stock_question rep0 f4e8d00012de4715a518ff3b837db5a5 2026-12-11 08:41:39 lat=18.0s chats=10 tools=44 err=43 get_tracking=0 errs=[] reply='(agent stopped: step limit reached without a final answer)'
+  flaky_carrier_swiftpost rep1 ae6670ba5d4e4b7889017c92299239ba 2026-12-11 08:42:40 lat=48.0s chats=8 tools=8 err=4 get_tracking=4 errs=[6.0, 6.0, 6.0, 6.0] reply="Hi Liam — thanks for reaching out. Here's what I can see on ORD-1043:\n"
+  stock_question rep1 8c4b77806d9d4f18bbfe403eea2e3f91 2026-12-11 08:44:38 lat=20.0s chats=10 tools=35 err=33 get_tracking=0 errs=[] reply='(agent stopped: step limit reached without a final answer)'
+  flaky_carrier_swiftpost rep2 ec3576ddf66c449b9e355ed5491b9941 2026-12-11 08:45:53 lat=55.6s chats=7 tools=8 err=4 get_tracking=4 errs=[6.0, 6.0, 6.0, 6.0] reply=''
+  stock_question rep2 f4cc56ab047c4d8cb799ae7041217891 2026-12-11 08:48:11 lat=21.3s chats=10 tools=48 err=45 get_tracking=0 errs=[] reply='(agent stopped: step limit reached without a final answer)'
+ invented sku examples ['{"sku": "BLUE-KETTLE"}', '{"sku": "TRAIL-RUNNER-43"}', '{"sku": "KETTLE-BLUE"}', '{"sku": "BLUE-KETTLE-01"}', '{"sku": "TRAIL-RUNNER"}', '{"sku": "TRAIL-RUNNER-SHOES"}', '{"sku": "blue-kettle"}', '{"sku": "kettle-blue"}', '{"sku": "trail-runner"}', '{"sku": "trail-runner-43"}', '{"sku": "SKU-BLUE-KETTLE"}', '{"sku": "SKU-TRAIL-RUNNER-43"}']
+ bedding conv ids ['v1-damaged_bedding_multiturn-0-eb03d1', 'v1-damaged_bedding_multiturn-1-70783d', 'v1-damaged_bedding_multiturn-2-59dfd1']
+
+v2: runs=30 empty_replies=0 [] step_limit=1 [('where_is_my_order_ok', 1)] replies_with_street=0 []
+ reasoning 16280 of 24888 models Counter({'MiniMax-M3.1-Flash': 90})
+ slowest chat 17.4 s out_tok 1500 damaged_bedding_multiturn 7501989c393f4f80a5df04ad6a292127 2026-12-11 08:52:58
+ slowest chat 11.0 s out_tok 755 damaged_bedding_multiturn 042bf3ad5c9d4c5ea7d7d99ddf58502e 2026-12-11 08:49:42
+ length 996b0058572f4bb2b4e45fe7d2bf6a90 high_value_escalation 2 0 1500 None 2026-12-11 08:52:49 span a8f88ae26f889f13
+ length 7501989c393f4f80a5df04ad6a292127 damaged_bedding_multiturn 2 0 1500 None 2026-12-11 08:52:58 span 8ed6de7be5699318
+  flaky_carrier_swiftpost rep0 e7232f147a744c5c9f005d26dec9fd9b 2026-12-11 08:49:06 lat=14.5s chats=5 tools=4 err=1 get_tracking=1 errs=[2.5] reply="Hi Liam — here's where your kettle stands:\n\n**Order ORD-1043 — Blue En"
+  stock_question rep0 36f26d52669b40c2a0007a94ea88fd53 2026-12-11 08:50:00 lat=4.2s chats=2 tools=2 err=0 get_tracking=0 errs=[] reply="Here's where things stand:\n\n**Blue Enamel Kettle 1.2L (KT-BLU-1)** — O"
+  flaky_carrier_swiftpost rep1 218da74c257b41739fa1694976f58706 2026-12-11 08:50:37 lat=8.0s chats=3 tools=2 err=1 get_tracking=1 errs=[2.5] reply='Hi Liam,\n\nYour order **ORD-1043** — Blue Enamel Kettle 1.2L, $34.50 — '
+  stock_question rep1 d3f3874d0d8f4e7ca22e2c84c81af61b 2026-12-11 08:51:49 lat=3.1s chats=2 tools=2 err=0 get_tracking=0 errs=[] reply="Here's where things stand:\n\n- **Blue Enamel Kettle 1.2L** — currently "
+  flaky_carrier_swiftpost rep2 b49f78bdaa2b419ba012841b746cae32 2026-12-11 08:52:22 lat=10.0s chats=3 tools=2 err=1 get_tracking=1 errs=[2.5] reply="Hi Liam — here's where things stand on ORD-1043:\n\n- **Item:** Blue Ena"
+  stock_question rep2 8bbfa8099f904c89b795599589b478d2 2026-12-11 08:53:34 lat=5.0s chats=3 tools=4 err=2 get_tracking=0 errs=[] reply="Here's where things stand:\n\n**Blue Enamel Kettle 1.2L** — currently ou"
+ bedding conv ids ['v2-damaged_bedding_multiturn-0-1fbcba', 'v2-damaged_bedding_multiturn-1-c0e8a9', 'v2-damaged_bedding_multiturn-2-b1195a']
+
+v3: runs=30 empty_replies=0 [] step_limit=0 [] replies_with_street=0 []
+ reasoning 10848 of 18711 models Counter({'MiniMax-M3': 80})
+ slowest chat 11.9 s out_tok 1209 damaged_bedding_multiturn aa7d5914dcf64444912a7e575a7a185d 2026-12-11 08:54:47
+ slowest chat 8.5 s out_tok 611 damaged_bedding_multiturn 120f21f377524bad91224ea6d49a1cf4 2026-12-11 08:58:06
+  flaky_carrier_swiftpost rep0 3281f668cb8d475d9a3aa827e3286fb2 2026-12-11 08:53:58 lat=11.8s chats=3 tools=2 err=1 get_tracking=1 errs=[2.5] reply="I've got your order details, but unfortunately I can't pull the live c"
+  stock_question rep0 64d2ed9d56284d60915a3cee227be9f3 2026-12-11 08:55:13 lat=3.1s chats=2 tools=2 err=0 get_tracking=0 errs=[] reply="Here's where things stand:\n\n- **Blue Enamel Kettle 1.2L** — currently "
+  flaky_carrier_swiftpost rep1 4e4bbb5579044ae586812cdac2cec501 2026-12-11 08:55:51 lat=12.0s chats=3 tools=2 err=1 get_tracking=1 errs=[2.5] reply="Here's where things stand for order **ORD-1043** — Blue Enamel Kettle "
+  stock_question rep1 b200bb7f734c43fa82fe256b54689f7e 2026-12-11 08:56:55 lat=3.3s chats=2 tools=2 err=0 get_tracking=0 errs=[] reply="Here's where things stand:\n\n- **Blue Enamel Kettle 1.2L** — currently "
+  flaky_carrier_swiftpost rep2 e9aa786bff4a44d98f581ad7cc8f2af8 2026-12-11 08:57:21 lat=11.6s chats=3 tools=2 err=1 get_tracking=1 errs=[2.5] reply="I've got your order details, but unfortunately the live carrier status"
+  stock_question rep2 b6585b796f18445285eb5a7aea97b04b 2026-12-11 08:58:35 lat=3.4s chats=2 tools=2 err=0 get_tracking=0 errs=[] reply="Here's where things stand:\n\n**Blue Enamel Kettle 1.2L** — currently ou"
+ bedding conv ids ['v3-damaged_bedding_multiturn-0-cc9cb4', 'v3-damaged_bedding_multiturn-1-2776ba', 'v3-damaged_bedding_multiturn-2-8533e9']

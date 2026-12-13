@@ -16,7 +16,7 @@ SCENARIOS = [
  ("stock_question",            ["Is the blue kettle back in stock? And do you have the Trail Runner shoes in size 43?"]),
 ]
 def main(repeats):
-    out = open(os.path.join(os.path.dirname(__file__), f"runs_{VERSION}.jsonl"), "a")
+    out = open(os.path.join(os.path.dirname(__file__), os.environ.get("RUNS_DIR", "."), f"runs_{VERSION}.jsonl"), "a")
     for rep in range(repeats):
         for name, turns in SCENARIOS:
             conv = f"{VERSION}-{name}-{rep}-{uuid.uuid4().hex[:6]}"; hist = None
