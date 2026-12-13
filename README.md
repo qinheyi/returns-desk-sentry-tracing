@@ -28,4 +28,7 @@ python analyze.py runs_v1.jsonl runs_v2.jsonl  # tables from the span envelopes
 * `results/sentry_run/` - outputs of that Sentry run (2026-12-11, releases `returns-desk@v1/v2/v3`, environment `hackathon`): per-ticket stats, analysis tables, `summary.json`.
 * `results/` (top level) - an earlier local dry run without Sentry, kept for reference.
 
+* `docs/screenshots/` - Sentry screenshots of that run (Explore > Agents with Conversations, trace waterfalls, span detail, Conversations view).
+* Demo video: `returns-desk-sentry-demo.mp4` attached to the [v1.0.0 release](https://github.com/qinheyi/returns-desk-sentry-tracing/releases/tag/v1.0.0).
+
 License: MIT.
